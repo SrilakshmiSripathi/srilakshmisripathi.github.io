@@ -1,0 +1,68 @@
+# Srilakshmi Sripathi — Full-Stack Software Engineer · Research Data Engineer
+
+> One-page fact sheet of Srilakshmi Sripathi's professional site. For full structured content, see /content.jsonl (JSONL, one JSON object per line, emitted in page order: hero, intro, projects, proven-skills, upskilling-skills, experience, open-source, certifications, trainings, education, contact).
+
+## Resume
+- Downloadable PDF: https://srilakshmi.dev/resume
+
+## Positioning
+
+- Name: Srilakshmi Sripathi
+- Title: Full-Stack Software Engineer · Research Data Engineer
+- Location: Indianapolis, IN
+- Email: hello@srilakshmi.dev
+- Blog: https://hashnode.com/@SrilakshmiSripathi
+- GitHub: https://github.com/SrilakshmiSripathi
+- Website: https://srilakshmi.dev
+- LinkedIn: https://www.linkedin.com/in/srilakshmisripathi/
+- 5+ years of software engineering experience · MS in Computer Science · Indianapolis, IN
+- Summary: Full-Stack Software Engineer at Indeed · Hardware Sub-bench Audio Test Engineer at Ford · Research Data Engineer at Oakland University — now unifying the three into AI infrastructure & platform engineering.
+- Status: Re-entering the job market January 2027 — targeting AI infrastructure & platform engineering roles (Kubernetes, Ansible, Terraform, HelixScale).
+
+## Evidence
+- Indeed (Feb 2022 – Apr 2023): Full-Stack Software Engineer — React/TypeScript/GraphQL, 100+ Jest tests, PagerDuty triage, deployment workflows.
+- Ford (Sep 2020 – Feb 2022): Hardware Sub-bench Audio Test Engineer — 500+ SYNC-module tests in 30 days, MTTD reduction via predictive log analytics.
+- Oakland University (Feb 2019 – Sep 2020): Research Data Engineer (Graduate Research Assistant) — Master's thesis — monolithic batch ETL pipeline processing 1 TB of raw StackOverflow XML → CSV; ~400K Q&A (150K Big Data + 250K Concurrency topics); Senti4SD sentiment analysis; Kendall bivariant correlation; GCP BigQuery.
+- Google / Google AdWords (Jul 2014 – Nov 2014): Process Associate · AdWords, Hyderabad, India.
+- TechM (Jan 2013 – Jul 2014): Associate Data Quality Analyst | GIS, Hyderabad, India.
+- Open Source: Job Seeker Analytics — JustAJobApp (2024) — 4 merged PRs enhancing the React UI. [github.com/JustAJobApp/jobseeker-analytics](https://github.com/JustAJobApp/jobseeker-analytics)
+
+## In progress
+- HelixScale — hybrid HPC + cloud platform design (Kubernetes + host-managed Slurm, Apptainer-packaged NVIDIA OpenFold3 NIM, Weaviate + FastAPI, Terraform → Ansible → Helm). Not deployed; design-stage.
+- CKA (in progress)
+
+## Certifications
+- NVIDIA Certified Associate — AI Infrastructure and Operations (NCA-AIIO) — April 2026
+- CKA (Certified Kubernetes Administrator) — in progress
+
+## Training & Workshops
+- Unlocking HPC Performance with AMD Tools & GPUs — CC-FR (NCC France) / AMD / CASTIEL-3 (Nov 2026)
+- Inclusive Open Source Community Orientation (LFC102) — The Linux Foundation (Aug 2026)
+- Virtual Hands-On HPC Crash Course (HPC / AI / Quantum) — Oak Ridge Leadership Computing Facility (OLCF) (May–June 2026, completed July 2026)
+- Qiskit Global Summer School 2026 — Quantum Excellence — IBM Quantum (July 2026)
+
+## Skills (proven, production)
+Software Engineering: React · TypeScript · Node.js · GraphQL · Python · SQL · Jest · CI/CD · Git
+Cloud & Deployment: AWS (S3, Lambda, CloudWatch) · Contentful CMS · Deployment workflows
+Data & Analysis: Python / Jupyter · Hadoop / Hive · Power BI · DataRobot · GCP BigQuery
+Reliability & QA: PagerDuty triage · Root-cause analysis · CI/CD validation · Testing & validation
+
+## Skills (upskilling, in progress — not yet demonstrated)
+AI Infrastructure: PyTorch · Distributed training · NCCL · GPU/HPC
+Kubernetes / Platform: Kubernetes (kubeadm, K3s) · Helm · GPU node scheduling · Prometheus/Grafana · Terraform / Ansible
+Hybrid HPC / MLOps: SLURM · Apptainer · NVIDIA OpenFold3 / BioNeMo · Weaviate · FastAPI
+
+## Education
+- Master of Science in Computer Science — Oakland University (Rochester, MI), Feb 2019 – Sep 2020. Thesis: “On the Relation of Sentiment with Difficulty and Popularity in Stack Overflow” — sentiment analysis with Senti4SD; Kendall bivariant correlation with popularity and difficulty.
+- Bachelor of Technology in Information Technology — JNTU, India.
+
+## Publications
+- "Interests, Difficulties, Sentiments, and Tool Usages of Concurrency Developers: A Large-Scale Study on Stack Overflow" — arXiv:2109.03138 (cs.SE), 2021 — Mehdi Bagherzadeh, Syed Ahmed, Srilakshmi Sripathi, Raffi Khatchadourian. [PDF](https://arxiv.org/pdf/2109.03138v2)
+- Going Big: A Large-Scale Study on What Big Data Developers Ask — AcademicWorks (CUNY). [View Publication Acknowledgment ↗](https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=1615&context=hc_pubs)
+
+## Contact
+- Email: hello@srilakshmi.dev
+- Blog: https://hashnode.com/@SrilakshmiSripathi
+- GitHub: https://github.com/SrilakshmiSripathi
+- Website: https://srilakshmi.dev
+- LinkedIn: https://www.linkedin.com/in/srilakshmisripathi/
