@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import "./globals.css";
 
 const siteUrl = "https://srilakshmi.dev";
@@ -78,10 +77,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body suppressHydrationWarning>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {children}
-        <Script
+        <script
+          type="module"
           src="https://static.cloudflareinsights.com/beacon.min.js"
           data-cf-beacon='{"token": "e7bb14d1caed435ba50de37357e2d130"}'
-          strategy="afterInteractive"
         />
       </body>
     </html>
