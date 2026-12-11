@@ -1,4 +1,4 @@
-# Srilakshmi Sripathi — Full-Stack Software Engineer · Research Data Engineer
+# Srilakshmi Sripathi — Associate Research Engineer
 
 > One-page fact sheet of Srilakshmi Sripathi's professional site. For full structured content, see /content.jsonl (JSONL, one JSON object per line, emitted in page order: hero, intro, projects, proven-skills, upskilling-skills, experience, open-source, certifications, trainings, education, contact).
 
@@ -8,7 +8,7 @@
 ## Positioning
 
 - Name: Srilakshmi Sripathi
-- Title: Full-Stack Software Engineer · Research Data Engineer
+- Title: Associate Research Engineer
 - Location: Indianapolis, IN
 - Email: hello@srilakshmi.dev
 - Blog: https://hashnode.com/@SrilakshmiSripathi
@@ -16,13 +16,13 @@
 - Website: https://srilakshmi.dev
 - LinkedIn: https://www.linkedin.com/in/srilakshmisripathi/
 - 5+ years of software engineering experience · MS in Computer Science · Indianapolis, IN
-- Summary: Full-Stack Software Engineer at Indeed · Hardware Sub-bench Audio Test Engineer at Ford · Research Data Engineer at Oakland University — now unifying the three into AI infrastructure & platform engineering.
+- Summary: Associate Research Engineer at Indeed · Software Test Engineer at Ford · Graduate Research Assistant (Data Engineer) at Oakland University — now unifying the three into AI infrastructure & platform engineering.
 - Status: Re-entering the job market January 2027 — targeting AI infrastructure & platform engineering roles (Kubernetes, Ansible, Terraform, HelixScale).
 
 ## Evidence
-- Indeed (Feb 2022 – Apr 2023): Full-Stack Software Engineer — React/TypeScript/GraphQL, 100+ Jest tests, PagerDuty triage, deployment workflows.
-- Ford (Sep 2020 – Feb 2022): Hardware Sub-bench Audio Test Engineer — 500+ SYNC-module tests in 30 days, MTTD reduction via predictive log analytics.
-- Oakland University (Feb 2019 – Sep 2020): Research Data Engineer (Graduate Research Assistant) — Master's thesis — monolithic batch ETL pipeline processing 1 TB of raw StackOverflow XML → CSV; ~400K Q&A (150K Big Data + 250K Concurrency topics); Senti4SD sentiment analysis; Kendall bivariant correlation; GCP BigQuery.
+- Indeed (Feb 2022 – Apr 2023): Associate Research Engineer(Full Stack) — React/TypeScript/GraphQL, 100+ Jest tests, PagerDuty triage, deployment workflows.
+- Ford (Sep 2020 – Feb 2022): Software Test Engineer — 500+ SYNC-module tests in 30 days, MTTD reduction via predictive log analytics.
+- Oakland University (Feb 2019 – Sep 2020): Graduate Research Assistant (Data Engineer) — Master's thesis — monolithic batch ETL pipeline processing 1 TB of raw StackOverflow XML → CSV; ~400K Q&A (150K Big Data + 250K Concurrency topics); Senti4SD sentiment analysis; Kendall bivariant correlation; GCP BigQuery.
 - Google / Google AdWords (Jul 2014 – Nov 2014): Process Associate · AdWords, Hyderabad, India.
 - TechM (Jan 2013 – Jul 2014): Associate Data Quality Analyst | GIS, Hyderabad, India.
 - Open Source: Job Seeker Analytics — JustAJobApp (2024) — 4 merged PRs enhancing the React UI. [github.com/JustAJobApp/jobseeker-analytics](https://github.com/JustAJobApp/jobseeker-analytics)

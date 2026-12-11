@@ -18,9 +18,9 @@ export interface CertificationLike {
 
 export const profile = {
   name: "Srilakshmi Sripathi",
-  title: "Full-Stack Software Engineer · Research Data Engineer",
+  title: "Associate Research Engineer",
   tagline:
-    "Full-Stack Software Engineer at Indeed · Hardware Sub-bench Audio Test Engineer at Ford · Research Data Engineer at Oakland University — now unifying the three into AI infrastructure & platform engineering.",
+    "Associate Research Engineer at Indeed · Software Test Engineer at Ford · Graduate Research Assistant (Data Engineer) at Oakland University — now unifying the three into AI infrastructure & platform engineering.",
   location: "Indianapolis, IN",
   blog: "https://hashnode.com/@SrilakshmiSripathi",
   email: "hello@srilakshmi.dev",
@@ -30,9 +30,9 @@ export const profile = {
 };
 
 export const summary = [
-  "Indeed (Feb 2022 – Apr 2023) — Full-Stack Software Engineer: React/TypeScript/GraphQL tooling · 100+ Jest tests · PagerDuty triage · AWS/Contentful production deployments.",
-  "Ford Motor Company (Sep 2020 – Feb 2022) — Hardware Sub-bench Audio Test Engineer: 500+ SYNC-module tests in 30 days · predictive log analytics (Hive/Power BI) for MTTD reduction.",
-  "Oakland University (Feb 2019 – Sep 2020) — Research Data Engineer (Master's thesis): 1 TB XML → CSV batch ETL, ~400K Big Data/Concurrency Q&A · Senti4SD sentiment analysis · Kendall bivariant correlation · GCP BigQuery.",
+  "Indeed (Feb 2022 – Apr 2023) — Associate Research Engineer(Full Stack): React/TypeScript/GraphQL tooling · 100+ Jest tests · PagerDuty triage · AWS/Contentful production deployments.",
+  "Ford Motor Company (Sep 2020 – Feb 2022) — Software Test Engineer: 500+ SYNC-module tests in 30 days · predictive log analytics (Hive/Power BI) for MTTD reduction.",
+  "Oakland University (Feb 2019 – Sep 2020) — Graduate Research Assistant (Data Engineer) (Master's thesis): 1 TB XML → CSV batch ETL, ~400K Big Data/Concurrency Q&A · Senti4SD sentiment analysis · Kendall bivariant correlation · GCP BigQuery.",
 ];
 
 export const provenSkills = [
@@ -74,7 +74,7 @@ export const upskillingSkills = [
 
 export const experience = [
   {
-    role: "Full-Stack Software Engineer",
+    role: "Associate Research Engineer(Full Stack)",
     company: "Indeed",
     url: "https://indeed.com",
     period: "Feb 2022 – Apr 2023",
@@ -88,7 +88,7 @@ export const experience = [
     stack: "React · TypeScript · GraphQL · Node.js · AWS · Contentful",
   },
   {
-    role: "Hardware Sub-bench Audio Test Engineer",
+    role: "Software Test Engineer",
     company: "Ford Motor Company",
     url: "https://www.ford.com",
     period: "Sep 2020 – Feb 2022",
@@ -101,7 +101,7 @@ export const experience = [
     stack: "Python · Hadoop / Hive · Power BI · DataRobot · JIRA",
   },
   {
-    role: "Research Data Engineer",
+    role: "Graduate Research Assistant (Data Engineer)",
     company: "Oakland University · graduate research assistant",
     url: "https://www.oakland.edu/secs/",
     period: "",

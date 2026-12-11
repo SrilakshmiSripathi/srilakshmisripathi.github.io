@@ -1,6 +1,6 @@
 # srilakshmi.dev
 
-Personal portfolio and resume site for Srilakshmi Sripathi — full-stack software engineer and research data engineer. Static site built with Next.js (App Router, static export) + React + TypeScript, deployed to GitHub Pages.
+Personal portfolio and resume site for Srilakshmi Sripathi — Associate Research Engineer(Full Stack). Static site built with Next.js (App Router, static export) + React + TypeScript, deployed to GitHub Pages.
 
 **Live:** https://srilakshmi.dev
 

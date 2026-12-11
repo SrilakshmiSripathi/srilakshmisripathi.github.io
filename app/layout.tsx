@@ -13,16 +13,16 @@ const jsonLd = {
     "https://www.linkedin.com/in/srilakshmisripathi/",
     "https://hashnode.com/@SrilakshmiSripathi",
   ],
-  jobTitle: "Full-Stack Software Engineer · Research Data Engineer",
+  jobTitle: "Associate Research Engineer",
   description:
-    "Full-Stack Software Engineer at Indeed · Hardware Sub-bench Audio Test Engineer at Ford · Research Data Engineer at Oakland University — now unifying the three into AI infrastructure & platform engineering. MS in CS · Indianapolis, IN.",
+    "Associate Research Engineer at Indeed · Software Test Engineer at Ford · Graduate Research Assistant (Data Engineer) at Oakland University — now unifying the three into AI infrastructure & platform engineering. MS in CS · Indianapolis, IN.",
   alumniOf: { "@type": "CollegeOrUniversity", name: "Oakland University" },
   knowsAbout: ["Kubernetes", "Ansible", "Terraform", "GPU/HPC", "AI Infrastructure", "Platform Engineering", "Data Engineering", "MLOps", "SLURM", "Weaviate", "FastAPI"],
   address: { "@type": "PostalAddress", addressLocality: "Indianapolis", addressRegion: "IN", addressCountry: "US" },
 };
-const title = "Srilakshmi Sripathi — Full-Stack Software Engineer · Research Data Engineer";
+const title = "Srilakshmi Sripathi — Associate Research Engineer";
 const description =
-  "Full-Stack Software Engineer at Indeed · Hardware Sub-bench Audio Test Engineer at Ford · Research Data Engineer at Oakland University — now unifying the three into AI infrastructure & platform engineering. Re-entering the job market January 2027 · Indianapolis, IN.";
+  "Associate Research Engineer at Indeed · Software Test Engineer at Ford · Graduate Research Assistant (Data Engineer) at Oakland University — now unifying the three into AI infrastructure & platform engineering. Re-entering the job market January 2027 · Indianapolis, IN.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -32,8 +32,7 @@ export const metadata: Metadata = {
   },
   description,
   keywords: [
-    "Full-Stack Software Engineer",
-    "Research Data Engineer",
+    "Associate Research Engineer",
     "Platform Engineer",
     "Kubernetes Engineer",
     "GPU/HPC",
